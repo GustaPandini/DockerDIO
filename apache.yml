@@ -1,0 +1,8 @@
+apache:
+  listen: 80
+  server_name: "meusite.local"
+  document_root: "./app"
+  directory_index: "index.html"
+  extra:
+    - "AllowOverride All"
+    - "Require all granted"

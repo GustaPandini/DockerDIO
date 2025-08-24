@@ -1,0 +1,17 @@
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\bin\Debug\net9.0\DockerDIO.exe
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\bin\Debug\net9.0\DockerDIO.deps.json
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\bin\Debug\net9.0\DockerDIO.runtimeconfig.json
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\bin\Debug\net9.0\DockerDIO.dll
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\bin\Debug\net9.0\DockerDIO.pdb
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\bin\Debug\net9.0\YamlDotNet.dll
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.csproj.AssemblyReference.cache
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.AssemblyInfoInputs.cache
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.AssemblyInfo.cs
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.csproj.CoreCompileInputs.cache
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.csproj.Up2Date
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.dll
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\refint\DockerDIO.dll
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.pdb
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\DockerDIO.genruntimeconfig.cache
+C:\Users\gugui\Desktop\Curso DIO .NET 2025\Projetos VScode\DockerDIO\obj\Debug\net9.0\ref\DockerDIO.dll
